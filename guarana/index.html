@@ -1,0 +1,438 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adega Guaraná</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #101010;
+  color: white;
+}
+
+header {
+  background: #171717;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  color: #ffd000;
+  font-size: 25px;
+  font-weight: 900;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #ffd000;
+}
+
+.hero {
+  min-height: 550px;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+  background:
+  linear-gradient(90deg, #000e, #0007),
+  url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600")
+  center/cover;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero h1 {
+  font-size: clamp(45px, 7vw, 75px);
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: #ffd000;
+}
+
+.hero p {
+  color: #ddd;
+  font-size: 18px;
+  margin-bottom: 30px;
+  line-height: 1.7;
+}
+
+.btn {
+  display: inline-block;
+  background: #ffd000;
+  color: #111;
+  padding: 15px 24px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  background: white;
+}
+
+section {
+  padding: 80px 8%;
+}
+
+.titulo {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.titulo h2 {
+  font-size: 35px;
+}
+
+.titulo span {
+  color: #ffd000;
+}
+
+.titulo p {
+  color: #aaa;
+  margin-top: 10px;
+}
+
+.sobre {
+  background: #191919;
+  text-align: center;
+}
+
+.sobre p {
+  max-width: 750px;
+  margin: auto;
+  color: #ccc;
+  line-height: 1.9;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: #1d1d1d;
+  border: 1px solid #333;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #ffd000;
+}
+
+.card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.card div {
+  padding: 22px;
+}
+
+.card h3 {
+  color: #ffd000;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #aaa;
+}
+
+.localizacao {
+  background: #191919;
+  text-align: center;
+}
+
+.local-box {
+  max-width: 750px;
+  margin: auto;
+  padding: 35px 20px;
+  background: #222;
+  border: 1px solid #444;
+  border-radius: 12px;
+}
+
+.local-box h3 {
+  color: #ffd000;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.local-box p {
+  color: #ccc;
+  margin-bottom: 25px;
+  line-height: 1.7;
+}
+
+.aviso {
+  margin: 30px 0;
+  color: #ffd000;
+  font-weight: bold;
+  font-size: 17px;
+}
+
+.contato {
+  text-align: center;
+}
+
+.contato p {
+  color: #aaa;
+  margin: 15px 0 25px;
+}
+
+.whatsapp {
+  background: #25d366;
+  color: white;
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  padding: 15px 22px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  z-index: 20;
+}
+
+footer {
+  background: #080808;
+  text-align: center;
+  padding: 25px;
+  color: #888;
+}
+
+footer span {
+  color: #ffd000;
+}
+
+@media(max-width: 750px) {
+  header {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  nav {
+    gap: 13px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    font-size: 13px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 470px;
+    padding: 55px 6%;
+  }
+
+  section {
+    padding: 60px 6%;
+  }
+
+  .titulo h2 {
+    font-size: 28px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">ADEGA GUARANÁ</div>
+
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#localizacao">Localização</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <h1>SEJA BEM-VINDO À <span>GUARANÁ</span></h1>
+
+    <p>
+      Qualidade, variedade e atendimento especial.
+      Conheça nossa adega e venha nos visitar!
+    </p>
+
+    <a href="#localizacao" class="btn">
+      NOSSA LOCALIZAÇÃO
+    </a>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="titulo">
+    <h2>SOBRE A <span>GUARANÁ</span></h2>
+    <p>Um espaço preparado para receber você.</p>
+  </div>
+
+  <p>
+    A Adega Guaraná busca oferecer variedade,
+    qualidade e um atendimento especial.
+    Nosso objetivo é receber você com atenção
+    e proporcionar uma ótima experiência.
+  </p>
+</section>
+
+<section id="produtos">
+  <div class="titulo">
+    <h2>NOSSOS <span>PRODUTOS</span></h2>
+    <p>Conheça algumas das nossas opções.</p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581636625402-29b2a704ef13?w=700" alt="Refrigerantes">
+      <div>
+        <h3>Refrigerantes</h3>
+        <p>Variedade de bebidas para você escolher.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=700" alt="Água">
+      <div>
+        <h3>Águas e sucos</h3>
+        <p>Opções para refrescar seu dia.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1547595628-c61a29f496f0?w=700" alt="Petiscos">
+      <div>
+        <h3>Petiscos</h3>
+        <p>Opções variadas para seus momentos.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="localizacao" id="localizacao">
+  <div class="titulo">
+    <h2>ONDE <span>ESTAMOS</span></h2>
+    <p>Venha conhecer a Adega Guaraná!</p>
+  </div>
+
+  <div class="local-box">
+    <h3>📍 Nossa localização</h3>
+
+    <p>
+      Clique no botão abaixo para visualizar
+      nosso endereço e encontrar o caminho
+      até o estabelecimento.
+    </p>
+
+    <a id="maps" class="btn" href="#" target="_blank">
+      ABRIR NO GOOGLE MAPS
+    </a>
+
+    <div class="aviso">
+      NÃO FAZEMOS ENTREGAS!
+      <br>
+      ATENDIMENTO SOMENTE PRESENCIAL.
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="titulo">
+    <h2>FALE COM A <span>GUARANÁ</span></h2>
+    <p>Tem alguma dúvida? Entre em contato conosco!</p>
+  </div>
+
+  <a id="whatsappContato" class="btn" href="#" target="_blank">
+    FALAR PELO WHATSAPP
+  </a>
+</section>
+
+<footer>
+  © <span id="ano"></span> ADEGA GUARANÁ.
+  Todos os direitos reservados.
+</footer>
+
+<a id="whatsappFlutuante" class="whatsapp" href="#" target="_blank">
+  ☎ WhatsApp
+</a>
+
+<script>
+
+// PERSONALIZE AQUI:
+
+const telefone = "11 95918940i8";
+
+const endereco = "COLOQUE A RUA, NUMERO, BAIRRO E CIDADE";
+
+const mensagem = encodeURIComponent(
+  "Olá! Conheci a Adega Guaraná pelo site e gostaria de mais informações."
+);
+
+// WHATSAPP
+
+const linkWhatsApp =
+  "https://wa.me/" + telefone + "?text=" + mensagem;
+
+document.getElementById("whatsappContato").href = linkWhatsApp;
+
+document.getElementById("whatsappFlutuante").href = linkWhatsApp;
+
+// GOOGLE MAPS
+
+const linkMaps =
+  "https://www.google.com/maps/search/?api=1&query=" +
+  encodeURIComponent(endereco);
+
+document.getElementById("maps").href = linkMaps;
+
+// ANO AUTOMÁTICO
+
+document.getElementById("ano").textContent =
+  new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
